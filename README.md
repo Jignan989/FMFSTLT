@@ -1,6 +1,6 @@
 # FMFSTLT: Foundation Model for Speed-Test Learning Tasks
 
-[![CI](https://github.com/g-nitin-1/FMFSTLT/actions/workflows/ci.yml/badge.svg)](https://github.com/g-nitin-1/FMFSTLT/actions/workflows/ci.yml)
+[![CI](https://github.com/Jignan989/FMFSTLT/actions/workflows/ci.yml/badge.svg)](https://github.com/Jignan989/FMFSTLT/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -395,7 +395,7 @@ Baseline and ablation commands are documented in
 Python 3.10 or newer is required.
 
 ```bash
-git clone https://github.com/g-nitin-1/FMFSTLT.git
+git clone https://github.com/Jignan989/FMFSTLT.git
 cd FMFSTLT
 python3 -m venv .venv
 source .venv/bin/activate
